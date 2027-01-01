@@ -153,7 +153,7 @@ never becomes the latest release. Use one to test a release pipeline change
 before tagging a final version: a published `v*` tag cannot be moved or
 deleted afterwards.
 
-The same Go patch used by CI (`1.27.3`) builds the release. The attestation
+The same Go patch used by CI (`1.27.5`) builds the release. The attestation
 is the record that this workflow built those bytes; verify it with
 `--signer-workflow 0xF3tt/dorocap/.github/workflows/release.yml` so an
 attestation from any other workflow is rejected.
